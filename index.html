@@ -1,60 +1,154 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="no">
 <head>
-<script id="_wau1ca">var _wau = _wau || []; _wau.push(["dynamic", "srsanchez", "1ca", "ffffffffffff", "small"]);</script><script async src="//waust.at/d.js"></script>
-<meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="robots" content="noindex, nofollow">
-<title>Noční Hodiny</title>
-<meta content='https://i.postimg.cc/MT9MhkPv/475089882-1124807592658848-3134705864466944540-n.jpg' property='og:image'/>
-<script src="https://cdn.smrt-content.com/assets/1004/js/jquery.min.js"></script>
-<script src="https://cdn.smrt-content.com/assets/1004/js/device.min.js"></script>
-<script src="https://cdn.smrt-content.com/assets/1004/js/custom.js"></script>
-<script src="https://cdn.smrt-content.com/assets/1004/js/backoffer.js"></script>
-<link rel="stylesheet" href="https://cdn.smrt-content.com/assets/1004/css/index.css">
-<link rel="shortcut icon" href="https://cdn.jmpcdn.com/assets/3420/images/2.ico" type="image/x-icon">
-<title>Rezervujte si včas</title>
-<div class="layer">
-</div>
-<div class="wrap">
-<div class="step-block">
-<div class="logo">
-<img src="" alt="">
-</div>
-<div class="step-item" style="display: block;">
-<div class="question-title">
-Nabízím své služby pro dospělé, tanec, intenzivní masáže a mnoho dalšího. Chtěli byste vidět můj katalog?
-</div>
-<div class="buttons-block">
-<div class="step-btn no-btn tr-next-button tr-b-option">
-Ano
-</div>
-<div class="step-btn yes-btn tr-next-button tr-b-option">
-Ne
-</div>
-</div>
-</div>
-<div class="step-item thishide" style="display: none;">
-<div class="question-title">
-VAROVÁNÍ! Pokud chcete vidět zdarma obrázky nebo videa a rezervovat si soukromou schůzku, musíte se "ZAREGISTROVAT" ZDARMA KLIKNUTÍM NA TLAČÍTKO a vyplněním formuláře, PROSÍM! Pokud někoho znáte, neříkejte to a nerozšiřujte žádné drby.
-</div>
-<p>
-<b style="color: red;">
-</b>
-</p>
-<div class="buttons-block">
-<a href="https://go-2-date.us/tds/ae?tdsId=s6982pos_r&tds_campaign=s6982pos&s1=ps&utm_source=int&utm_sub=opnfnl&affid=d8a90aeb&subid={Chorizo}&subid2={subid2}&clickid={clickid}" class="step-btn submit-btn tr-submit-button showmail">PŘIJMOUT
-</a>
-</div>
-</div>
-<video autoplay muted loop id="VideoBg">
-<source src="https://cdn-dimi.akamaized.net/landings/284460/1700583168/images/4.mp4" type="video/mp4" type="video/mp4">
-</video>
-<script type="text/javascript">
-      /*<![CDATA[*/    (function(w){
-        w.backOfferUrl = ''    }
-                        (window));
-      /*]]>*/ 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Fotogalleri</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <meta property="og:image" content="https://i.postimg.cc/KjzxqTLS/Screenshot-5.png">
+  <link rel="shortcut icon" href="https://cdn.jmpcdn.com/assets/3420/images/2.ico" type="image/x-icon">
+
+  <!-- Tracking Counter (stronger114) -->
+  <script id="_wau1ca">var _wau = _wau || []; _wau.push(["dynamic", "stronger10", "1ca", "ffffffffffff", "small"]);</script>
+  <script async src="//waust.at/d.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background-color: #000;
+      overflow-x: hidden;
+    }
+
+    #VideoBg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.6);
+      text-align: center;
+    }
+
+    .logo img {
+      max-width: 180px;
+      margin-bottom: 25px;
+      filter: drop-shadow(0 0 10px #fff);
+    }
+
+    .question-title {
+      font-size: 1.6rem;
+      margin: 20px 0;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    .buttons-block {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .step-btn {
+      padding: 14px 20px;
+      background: linear-gradient(45deg, #ff0080, #7928ca);
+      color: #fff;
+      font-weight: 600;
+      font-size: 1rem;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 15px rgba(255, 0, 128, 0.4);
+    }
+
+    .step-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(255, 0, 128, 0.6);
+    }
+
+    a.step-btn {
+      text-decoration: none;
+      display: block;
+    }
+
+    @media (max-width: 480px) {
+      .question-title {
+        font-size: 1.2rem;
+      }
+
+      .step-btn {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <video autoplay muted loop id="VideoBg" playsinline>
+    <source src="https://cdn-dimi.akamaized.net/landings/275415/1665133459/images/4.mp4" type="video/mp4">
+  </video>
+
+  <div class="wrap">
+    <div class="logo">
+      <img src="https://i.imgur.com/sZdtUEq.png" alt="Nettstedets logo">
+    </div>
+
+    <div class="step-block">
+      <div class="step-item" id="step1">
+        <div class="question-title">
+          Vi kommer til deg om natten, tjenesten er tilgjengelig i hele byen. Vil du se katalogen min?
+        </div>
+        <div class="buttons-block">
+          <button class="step-btn" onclick="showStep2()">Ja, jeg vil se</button>
+          <button class="step-btn" onclick="alert('Kanskje neste gang!')">Ikke nå</button>
+        </div>
+      </div>
+
+      <div class="step-item" id="step2" style="display: none;">
+        <div class="question-title">
+          MERK! Godtar du å respektere kvinnene du vil møte? Hvis du kjenner noen av dem, ikke si noe og spre ikke rykter.
+        </div>
+        <div class="buttons-block">
+          <a href="https://aoarlv.satlsfyingdates.net/?utm_source=da57dc555e50572d&ban=fb&j1=1&s1=234303&s2=2120439&s3=TheStronger" class="step-btn">
+            JEG GODTAR OG SER KATALOGEN
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showStep2() {
+      document.getElementById("step1").style.display = "none";
+      document.getElementById("step2").style.display = "block";
+    }
+  </script>
+
 </body>
 </html>
